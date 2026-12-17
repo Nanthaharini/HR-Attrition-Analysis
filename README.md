@@ -20,3 +20,11 @@ HR Analysis.pbix
 
 ## Objective
 To analyze employee attrition and provide meaningful insights that support better HR decision-making.
+
+## Dashboard Preview
+
+### 1. Overview Dashboard
+![Overview Dashboard](01_Overview_Dashboard.png)
+
+### 2. Attrition Analysis
+![Attrition Analysis](02_Attrition_Analysis.png)
